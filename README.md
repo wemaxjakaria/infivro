@@ -1,36 +1,99 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Infivro - Company Portfolio Website
+
+A modern, responsive portfolio website built with Next.js, TypeScript, and Tailwind CSS.
+
+## Features
+
+- 🎨 Modern dark theme design
+- 📱 Fully responsive layout
+- ⚡ Fast performance with Next.js
+- 🎯 SEO optimized
+- 💼 Portfolio showcase
+- 📞 Contact form
+- 🚀 Smooth animations and transitions
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
 
+- Node.js 18+ 
+- npm or yarn
+
+### Installation
+
+1. Clone the repository:
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone <repository-url>
+cd infivro
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+2. Install dependencies:
+```bash
+npm install
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+3. Run the development server:
+```bash
+npm run dev
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+4. Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-## Learn More
+## Project Structure
 
-To learn more about Next.js, take a look at the following resources:
+```
+src/
+├── app/
+│   ├── globals.css      # Global styles
+│   ├── layout.tsx       # Root layout
+│   └── page.tsx         # Home page
+└── components/
+    ├── Header.tsx       # Navigation header
+    ├── Hero.tsx         # Hero section
+    ├── Intro.tsx        # About section
+    ├── Portfolio.tsx    # Portfolio showcase
+    ├── Services.tsx     # Services section
+    ├── Contact.tsx      # Contact form
+    └── Footer.tsx       # Footer
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Sections
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- **Header**: Navigation with logo and menu
+- **Hero**: Main banner with call-to-action
+- **Intro**: About section with company info
+- **Portfolio**: Project showcase grid
+- **Services**: Services offered
+- **Contact**: Contact form and information
+- **Footer**: Links and company details
 
-## Deploy on Vercel
+## Technologies Used
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- **Next.js 14** - React framework
+- **TypeScript** - Type safety
+- **Tailwind CSS** - Styling
+- **React Hooks** - State management
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Customization
+
+### Colors
+The website uses a dark theme with green accents. You can customize colors in the Tailwind configuration or by modifying the component classes.
+
+### Content
+Update the content in each component file to match your company's information.
+
+### Images
+Replace placeholder images with your actual project screenshots and company assets.
+
+## Deployment
+
+The website can be deployed to any platform that supports Next.js:
+
+- Vercel (recommended)
+- Netlify
+- AWS Amplify
+- DigitalOcean App Platform
+
+## License
+
+This project is licensed under the MIT License.
